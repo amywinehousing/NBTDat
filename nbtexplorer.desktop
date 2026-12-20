@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NBTExplorer
+Comment=Browse and edit Minecraft NBT and region files
+Exec=nbtexplorer %F
+Icon=nbtexplorer
+Terminal=false
+Categories=Utility;
+Keywords=Minecraft;NBT;Anvil;
